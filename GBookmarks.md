@@ -9,3 +9,15 @@ Welcome to the gbookmarks wiki!
 
 [Prosys OPC UA Client](https://downloads.prosysopc.com/opc-ua-client-downloads.php)
 > 有mac版本哦
+
+[物联网IoT协议之OPC UA快速入门教程](https://www.debugself.com/2019/11/27/opc_guide/)
+> OPC UA之Hello World
+
+[Why OPC UA Matters](https://www.ni.com/zh-cn/innovations/white-papers/12/why-opc-ua-matters.html)
+* Cross-Platform Capabilities
+* Expanded Security
+* IT Integration
+* Compatibility
+* Applications
+* Conclusion
+* Additional Resources
