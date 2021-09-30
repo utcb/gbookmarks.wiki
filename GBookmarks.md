@@ -25,3 +25,25 @@ Welcome to the gbookmarks wiki!
 ### JAVA, JDK, OpenJDK, JVM, SunJDK, J2EE, J2SE, JSR
 [Project Jigsaw](https://openjdk.java.net/projects/jigsaw/)
 > Java平台的模块系统。JDK9开始，支持Module System
+
+### PaddlePaddle, PaddleClas, PaddleX, 飞桨, 百度飞桨, baidu, opensource, deeplearning, GPU
+[如何安装PaddleClas及其依赖项](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.2/docs/zh_CN/tutorials/install.md)
+> python 3.x, cuda, nvidia, nvidia-docker, gpu
+
+[基于Python预测引擎推理](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.2/docs/zh_CN/inference.md#图像分类模型推理)
+> 首先介绍如何将训练的模型转换成inference模型，然后依次介绍主体检测模型、特征提取模型在CPU、GPU上的预测方法， 之后介绍主体检测、特征提取、特征检索串联的预测方法，最后介绍图像分类的预测方法。
+
+[PaddleX -- 飞桨全流程开发工具](https://github.com/PaddlePaddle/PaddleX)
+> PaddleX 集成飞桨智能视觉领域图像分类、目标检测、语义分割、实例分割任务能力，将深度学习开发全流程从数据准备、模型训练与优化到多端部署端到端打通，并提供统一任务API接口及图形化开发界面Demo。开发者无需分别安装不同套件，以低代码的形式即可快速完成飞桨全流程开发。
+
+[PP飞桨零基础实践深度学习](https://www.paddlepaddle.org.cn/tutorials/projectdetail/656695)
+> 本课程即可作为深度学习的入门读物，也可作为人工智能或相关学科本科生和研究生的教材，还可供AI爱好者和从业者使用。本书内容深入浅出，结合深度学习理论与实践，使用百度飞桨平台实现自然语言处理、计算机视觉及个性化推荐等领域的经典应用。期待您学习本课程后，可以领悟并掌握深度学习的“套路”，并举一反三，轻松驾驭学业和工作中与深度学习相关的任务。
+
+[基于PaddleX的垃圾分类识别](https://github.com/thomas-yanxin/Garbage-test)
+> 本项目采用华为云人工智能大赛·垃圾分类挑战杯提供的数据集，并将其转换为ImageNet格式，使其适应于PaddleX的API接口。 数据集共分为四个大类，分别为可回收物、厨余垃圾、其他垃圾以及有害垃圾，每大类分类中又有细分，共分四十小类。 数据集总共含20736张图片，其中
+>> * 训练集（Train Set）: 14802张图片；
+>> * 测试集（Test Set）:  2956张图片；
+>> * 验证集(Validation Set): 2978张图片。
+
+[飞桨官方出品的一站式深度学习在线百科](https://github.com/PaddlePaddle/awesome-Deeplearning)
+> 课程类：零基础实践深度学习、产业实践深度学习、特色课程、飞桨套件课程汇总资料；书籍类：《动手学深度学习》paddle版；宝典类：深度学习百问、面试宝典；案例类：产业实践案例
