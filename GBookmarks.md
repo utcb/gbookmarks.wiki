@@ -14,13 +14,13 @@ Welcome to the gbookmarks wiki!
 > OPC UA之Hello World
 
 [Why OPC UA Matters](https://www.ni.com/zh-cn/innovations/white-papers/12/why-opc-ua-matters.html)
-* Cross-Platform Capabilities
-* Expanded Security
-* IT Integration
-* Compatibility
-* Applications
-* Conclusion
-* Additional Resources
+>> * Cross-Platform Capabilities
+>> * Expanded Security
+>> * IT Integration
+>> * Compatibility
+>> * Applications
+>> * Conclusion
+>> * Additional Resources
 
 ### JAVA, JDK, OpenJDK, JVM, SunJDK, J2EE, J2SE, JSR
 [Project Jigsaw](https://openjdk.java.net/projects/jigsaw/)
