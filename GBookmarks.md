@@ -47,3 +47,10 @@ Welcome to the gbookmarks wiki!
 
 [飞桨官方出品的一站式深度学习在线百科](https://github.com/PaddlePaddle/awesome-Deeplearning)
 > 课程类：零基础实践深度学习、产业实践深度学习、特色课程、飞桨套件课程汇总资料；书籍类：《动手学深度学习》paddle版；宝典类：深度学习百问、面试宝典；案例类：产业实践案例
+
+### Linux, TCP
+[Coping with the TCP TIME-WAIT state on busy Linux servers](https://vincent.bernat.ch/en/blog/2014-tcp-time-wait-state-linux)
+> 详细介绍了TCP连接生命周期，如何介绍TIME-WAIT连接：
+>> 对于incoming connection（disable socket lingering），
+>> 对于outgoing connection（net.ipv4.tcp_tw_reuse）。
+>> 任何时候，都不要使用net.ipv4.tcp_tw_recycle。
