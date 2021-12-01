@@ -51,6 +51,6 @@ Welcome to the gbookmarks wiki!
 ### Linux, TCP
 [Coping with the TCP TIME-WAIT state on busy Linux servers](https://vincent.bernat.ch/en/blog/2014-tcp-time-wait-state-linux)
 > 详细介绍了TCP连接生命周期，如何介绍TIME-WAIT连接：
->> 对于incoming connection（disable socket lingering），
->> 对于outgoing connection（net.ipv4.tcp_tw_reuse）。
->> 任何时候，都不要使用net.ipv4.tcp_tw_recycle。
+>> * 对于incoming connection（disable socket lingering），
+>> * 对于outgoing connection（net.ipv4.tcp_tw_reuse）。
+>> * 任何时候，都不要使用net.ipv4.tcp_tw_recycle。
