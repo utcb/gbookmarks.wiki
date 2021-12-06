@@ -1,5 +1,6 @@
 Welcome to the gbookmarks wiki!
 
+
 ### OPC, OPC UA
 [List of Open Source OPC UA Implementations](https://github.com/open62541/open62541/wiki/List-of-Open-Source-OPC-UA-Implementations)
 > 可以关注Java、Python和nodejs的OPC-UA开源实现。
@@ -22,9 +23,11 @@ Welcome to the gbookmarks wiki!
 >> * Conclusion
 >> * Additional Resources
 
+
 ### JAVA, JDK, OpenJDK, JVM, SunJDK, J2EE, J2SE, JSR
 [Project Jigsaw](https://openjdk.java.net/projects/jigsaw/)
 > Java平台的模块系统。JDK9开始，支持Module System
+
 
 ### PaddlePaddle, PaddleClas, PaddleX, 飞桨, 百度飞桨, baidu, opensource, deeplearning, GPU
 [如何安装PaddleClas及其依赖项](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.2/docs/zh_CN/tutorials/install.md)
@@ -48,9 +51,19 @@ Welcome to the gbookmarks wiki!
 [飞桨官方出品的一站式深度学习在线百科](https://github.com/PaddlePaddle/awesome-Deeplearning)
 > 课程类：零基础实践深度学习、产业实践深度学习、特色课程、飞桨套件课程汇总资料；书籍类：《动手学深度学习》paddle版；宝典类：深度学习百问、面试宝典；案例类：产业实践案例
 
+
 ### Linux, TCP
 [Coping with the TCP TIME-WAIT state on busy Linux servers](https://vincent.bernat.ch/en/blog/2014-tcp-time-wait-state-linux)
 > 详细介绍了TCP连接生命周期，如何介绍TIME-WAIT连接：
 >> * 对于incoming connection（disable socket lingering），
 >> * 对于outgoing connection（net.ipv4.tcp_tw_reuse）。
 >> * 任何时候，都不要使用net.ipv4.tcp_tw_recycle。
+
+
+### Low-Code, 低代码开发, 无代码开发
+[JEPaaS低代码开发平台产品、架构介绍。支持本地部署](https://www.bilibili.com/video/BV1DV411C7gr/)
+> JEPaaS是一款优秀的软件平台产品，可视化开发环境，低代码拖拽式配置开发，操作极其简单，可以帮助解决Java项目80%的重复工作，让开发更多关注业务逻辑，大大提高开发效率，能帮助公司大幅节省人力成本和时间成本，同时又不失灵活性。适用于搭建 OA、ERP、CRM、HR、HIS等所有的企业信息管理系统（且适用于集团公司部署）。
+
+[借助 Microsoft Power Apps，现在每个人都能快速构建和共享低代码应用](https://powerapps.microsoft.com/zh-cn/)
+
+[阿里钉钉的低代码应用搭建平台：宜搭](https://www.aliwork.com)
