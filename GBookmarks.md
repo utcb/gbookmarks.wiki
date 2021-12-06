@@ -64,6 +64,8 @@ Welcome to the gbookmarks wiki!
 [JEPaaS低代码开发平台产品、架构介绍。支持本地部署](https://www.bilibili.com/video/BV1DV411C7gr/)
 > JEPaaS是一款优秀的软件平台产品，可视化开发环境，低代码拖拽式配置开发，操作极其简单，可以帮助解决Java项目80%的重复工作，让开发更多关注业务逻辑，大大提高开发效率，能帮助公司大幅节省人力成本和时间成本，同时又不失灵活性。适用于搭建 OA、ERP、CRM、HR、HIS等所有的企业信息管理系统（且适用于集团公司部署）。
 
-[借助 Microsoft Power Apps，现在每个人都能快速构建和共享低代码应用](https://powerapps.microsoft.com/zh-cn/)
+[微软的低代码开发平台借助](https://powerapps.microsoft.com/zh-cn/)
+> Microsoft Power Apps，现在每个人都能快速构建和共享低代码应用
 
 [阿里钉钉的低代码应用搭建平台：宜搭](https://www.aliwork.com)
+> 阿里云原生（弹性扩容、动态调度、自动化运维）、钉原生（钉钉官方低代码应用搭建平台，和钉钉能力默认打通）
