@@ -69,3 +69,9 @@ Welcome to the gbookmarks wiki!
 
 [阿里钉钉的低代码应用搭建平台：宜搭](https://www.aliwork.com)
 > 阿里云原生（弹性扩容、动态调度、自动化运维）、钉原生（钉钉官方低代码应用搭建平台，和钉钉能力默认打通）
+
+
+### Bloack Chain, 区块链, 联盟链, NFT, Hyperledger, BTC
+[联盟链战国：五大巨头横向对比](https://www.infoq.cn/article/5-consortium-blockchain-comparison)
+| 联盟链实现 | 设计理念 | 生态 |
+| -------- | ------- | --- |
