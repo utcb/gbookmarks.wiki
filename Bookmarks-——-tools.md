@@ -5,5 +5,5 @@
 
 ### Fuck GFW
 - [记录各个包管理器使用代理的方法](https://github.com/comwrg/FUCK-GFW)
-- [WireGuard® is an extremely simple yet fast and modern VPN that utilizes state-of-the-art](https://www.wireguard.com/)
+- [WireGuard® 相比于传统VPN的核心优势是没有VPN网关，所有节点之间都可以点对点（P2P）连接](https://www.wireguard.com/)
 - [tailscale Zero config VPN 可以把自己所有的电脑、移动设备都加入一个局域网，对标花生壳的蒲公英](https://tailscale.com)
