@@ -16,5 +16,5 @@
 - [Your Freedom - Downloads](http://www.your-freedom.net/index.php)
 - [知乎截图盲水印清除 Zhihu Watermark Remover / Faker](https://github.com/OverflowCat/zhihu-watermark-remover)
 - [图片盲水印在线工具](https://stegonline.iculture.cc/) 
-> 图片LSB查看器类似于StegSolve，能够查看图片各通道的最低位(LSB)信息，做成网页的形式方便大家使用。目前支持 R/G/B/A Plane 0/1/2 模式，这样的功能对于一些盲水印的处理已经够用了
+  > 图片LSB查看器类似于StegSolve，能够查看图片各通道的最低位(LSB)信息，做成网页的形式方便大家使用。目前支持 R/G/B/A Plane 0/1/2 模式，这样的功能对于一些盲水印的处理已经够用了
 - 
